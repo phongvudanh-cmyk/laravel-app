@@ -3,10 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chopper</title>
+    <title>Document</title>
 </head>
 <body>
-    
-    <main></main>
+    <h3>Trang DetailProduct</h3>
 </body>
 </html>

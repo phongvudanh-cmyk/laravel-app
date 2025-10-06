@@ -22,6 +22,10 @@ class User extends Authenticatable
         'active_flg',
     ];
 
+    public function register($data){
+        
+    }
+
     // Trường ẩn khi serialize
     protected $hidden = [
         'password',
